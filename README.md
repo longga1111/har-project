@@ -202,7 +202,7 @@ Not all code in this repository was written directly by the author. Sources by f
 
 | Files | Source |
 |---|---|
-| `notebooks/HAR_EfficientNetB0_vs_NaiveBayes.ipynb` | Original experiment notebook by the author. Only code in cell 20 "Interpretability Demo" was generate using AI. The copy in this repo had small edits made with AI assistance:  a configuration note added. |
+| `notebooks/HAR_EfficientNetB0_vs_NaiveBayes.ipynb` | Experiment notebook by the author, **inspired by and partly adapted from** the Kaggle notebook [*EfficientNetB3 (Deep Learning) vs PGM Models*](https://www.kaggle.com/code/ramisamscproject/efficientnetb3-deep-learning-vs-pgm-models) by **ramisamscproject**, which compares EfficientNetB3 with probabilistic graphical models on the same HAR dataset and includes an interpretability demo ("Why PGMs Are Explainable"). The overall design of this project comes from that notebook: deep learning vs PGM comparison, pose features for the PGM side, and an interpretability demo. This project uses EfficientNetB0 instead of B3 and Gaussian Naive Bayes as the statistical model. *[Author: list here which cells you adapted from it, e.g. data pipeline, feature extraction, comparison charts, interpretability demo.]* The copy in this repo had small edits made with AI assistance: unused `pgmpy`/`hmmlearn` installs and an empty cell removed, one comment translated to English, and a configuration note added. |
 | `src/*.py`, `train_cnn.py`, `extract_pose_features.py`, `train_naive_bayes.py`, `compare_models.py`, `predict.py` | **Generated with AI assistance** (Anthropic Claude, model Opus 5.5, December 2026). The AI restructured the notebook's code into modules and command-line scripts. The model architecture, hyper-parameters, feature engineering and Naive Bayes explanation method come from the notebook. The CLI wrappers, result saving/loading and `predict.py` are new code written by the AI. |
 | `tests/test_core.py`, `run_all.sh` | **Generated with AI assistance** (Anthropic Claude, Opus 5.5). |
 | `README.md`, `data/README.md`, `results/metrics.md`, `requirements.txt`, `.gitignore` | **Drafted with AI assistance** (Anthropic Claude, Opus 5.5). The numbers in `results/metrics.md` and the figures in `results/figures/` are copied from the notebook's saved outputs. |
@@ -216,9 +216,12 @@ Every AI-generated Python file starts with a comment saying so.
 - **scikit-learn** (`GaussianNB`, `StandardScaler`, `PowerTransformer`, metrics), **NumPy, pandas, OpenCV, Matplotlib, seaborn**: open-source libraries, used through their public APIs.
 - The **MixUp** augmentation follows Zhang et al. (2018), and EfficientNet follows Tan & Le (2019) (see References).
 - **Dataset:** Human Action Recognition (HAR) Dataset by Meet Nagadia on Kaggle (see `data/README.md`).
+- **Inspiration / adapted work:** Kaggle notebook *EfficientNetB3 (Deep Learning) vs PGM Models* by ramisamscproject, https://www.kaggle.com/code/ramisamscproject/efficientnetb3-deep-learning-vs-pgm-models
 
 ## References
 
+- ramisamscproject. *EfficientNetB3 (Deep Learning) vs PGM Models*, Kaggle notebook.
+  https://www.kaggle.com/code/ramisamscproject/efficientnetb3-deep-learning-vs-pgm-models
 - Dataset: Nagadia, M. *Human Action Recognition (HAR) Dataset*, Kaggle.
   https://www.kaggle.com/datasets/meetnagadia/human-action-recognition-har-dataset
 - Tan, M. and Le, Q. (2019). *EfficientNet: Rethinking Model Scaling for Convolutional Neural
