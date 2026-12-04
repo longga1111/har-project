@@ -196,6 +196,27 @@ pushed a prediction towards one class rather than another.
   heights are strongly correlated), which costs accuracy.
 - Results come from a single run with one seed.
 
+## Code sources and AI use
+
+Not all code in this repository was written directly by the author. Sources by file:
+
+| Files | Source |
+|---|---|
+| `notebooks/HAR_EfficientNetB0_vs_NaiveBayes.ipynb` | Original experiment notebook by the author. *[Author: say here whether any notebook cells were AI-assisted or adapted from tutorials or other notebooks, and name them.]* The copy in this repo had small edits made with AI assistance: unused `pgmpy`/`hmmlearn` installs and an empty cell removed, one comment translated to English, and a configuration note added. |
+| `src/*.py`, `train_cnn.py`, `extract_pose_features.py`, `train_naive_bayes.py`, `compare_models.py`, `predict.py` | **Generated with AI assistance** (Anthropic Claude, model Opus 5.5, December 2026). The AI restructured the notebook's code into modules and command-line scripts. The model architecture, hyper-parameters, feature engineering and Naive Bayes explanation method come from the notebook. The CLI wrappers, result saving/loading and `predict.py` are new code written by the AI. |
+| `tests/test_core.py`, `run_all.sh` | **Generated with AI assistance** (Anthropic Claude, Opus 5.5). |
+| `README.md`, `data/README.md`, `results/metrics.md`, `requirements.txt`, `.gitignore` | **Drafted with AI assistance** (Anthropic Claude, Opus 5.5). The numbers in `results/metrics.md` and the figures in `results/figures/` are copied from the notebook's saved outputs. |
+
+Every AI-generated Python file starts with a comment saying so.
+
+**Third-party code, models and data used (not written by the author):**
+
+- **EfficientNetB0** architecture and ImageNet weights from `tf.keras.applications` (TensorFlow/Keras, Apache 2.0).
+- **MediaPipe Pose Landmarker** (`pose_landmarker_full.task`) and the MediaPipe Tasks API from Google (Apache 2.0). It is downloaded at run time.
+- **scikit-learn** (`GaussianNB`, `StandardScaler`, `PowerTransformer`, metrics), **NumPy, pandas, OpenCV, Matplotlib, seaborn**: open-source libraries, used through their public APIs.
+- The **MixUp** augmentation follows Zhang et al. (2018), and EfficientNet follows Tan & Le (2019) (see References).
+- **Dataset:** Human Action Recognition (HAR) Dataset by Meet Nagadia on Kaggle (see `data/README.md`).
+
 ## References
 
 - Dataset: Nagadia, M. *Human Action Recognition (HAR) Dataset*, Kaggle.

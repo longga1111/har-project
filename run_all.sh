@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Source: generated with AI assistance (Anthropic Claude, Opus 5.5, Dec 2026).
 # Run the whole pipeline end to end.
 #   ./run_all.sh           full run (GPU recommended for the CNN)
 #   ./run_all.sh --quick   small smoke test (a few minutes on CPU)

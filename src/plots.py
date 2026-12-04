@@ -1,3 +1,6 @@
+# Source: generated with AI assistance (Anthropic Claude, Opus 5.5, Dec 2026) by
+# refactoring the project notebook into a module.
+# See 'Code sources and AI use' in README.md.
 """Comparison charts. Every function saves a PNG and returns its path."""
 from pathlib import Path
 

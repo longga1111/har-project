@@ -1,3 +1,6 @@
+# Source: generated with AI assistance (Anthropic Claude, Opus 5.5, Dec 2026) by
+# refactoring the project notebook into a module.
+# See 'Code sources and AI use' in README.md.
 """Detect body pose with MediaPipe and save the 151 pose features for every image.
 
 This step is slow (about one image per 30-100 ms on CPU), so its output is cached

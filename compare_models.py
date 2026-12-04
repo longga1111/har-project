@@ -1,3 +1,6 @@
+# Source: generated with AI assistance (Anthropic Claude, Opus 5.5, Dec 2026) by
+# refactoring the project notebook into a module.
+# See 'Code sources and AI use' in README.md.
 """Compare the two trained models: summary table, comparison charts and a Markdown report.
 
 Run train_cnn.py and train_naive_bayes.py first.

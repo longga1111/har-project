@@ -1,3 +1,6 @@
+# Source: generated with AI assistance (Anthropic Claude, Opus 5.5, Dec 2026) by
+# writing tests for the refactored modules.
+# See 'Code sources and AI use' in README.md.
 """Fast tests that need neither the dataset, TensorFlow nor MediaPipe.
 
 Run with:  python -m pytest tests/
